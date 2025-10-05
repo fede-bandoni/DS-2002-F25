@@ -1,0 +1,98 @@
+[
+    {
+        "course_id": "ECE2600",
+        "section": "001",
+        "title": "Electronics",
+        "level": 2000,
+        "instructors": [
+            {
+                "name": "Prof. Zhang",
+                "role": "Primary"
+            },
+            {
+                "name": "Same Holliday",
+                "role": "TA"
+            }
+        ]
+    },
+    {
+        "course_id": "DS2002",
+        "section": "001",
+        "title": "Data Science Systems",
+        "level": 2000,
+        "instructors": [
+            {
+                "name": "Austin Rivera",
+                "role": "Primary"
+            },
+            {
+                "name": "Heywood Williams-Tracy",
+                "role": "TA"
+            }
+        ]
+    },
+    {
+        "course_id": "CS3130",
+        "section": "001",
+        "title": "Computer Systems and Org 2",
+        "level": 3000,
+        "instructors": [
+            {
+                "name": "Prof. Reiss",
+                "role": "Primary"
+            }
+        ]
+    },
+    {
+        "course_id": "CS3140",
+        "section": "002",
+        "title": "Software Dev Essentials",
+        "level": 3000,
+        "instructors": [
+            {
+                "name": "Prof. Nguyen",
+                "role": "Primary"
+            }
+        ]
+    },
+    {
+        "course_id": "ECE2700",
+        "section": "001",
+        "title": "Signals and Systems",
+        "level": 2000,
+        "instructors": [
+            {
+                "name": "Dr. Lee",
+                "role": "Primary"
+            }
+        ]
+    },
+    {
+        "course_id": "MUBD2630",
+        "section": "001",
+        "title": "Marching Band III",
+        "level": 2000,
+        "instructors": [
+            {
+                "name": "Dr. Tackitt",
+                "role": "Primary"
+            }
+        ]
+    },
+    {
+        "course_id": "ENGR1010",
+        "section": "015",
+        "title": "Engineering Foundations",
+        "level": 1000,
+        "instructors": [
+            {
+                "name": "Prof. McAlister",
+                "role": "Primary"
+            },
+            {
+                "name": "Fede Bandoni",
+                "role": "TA"
+            }
+        ]
+    }
+]
